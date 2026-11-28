@@ -1,7 +1,7 @@
 id=OneUICore
 name=One UI Core
-version=v2.5
-versionCode=25
+version=v2.6
+versionCode=26
 author=Rei Ryuki the Fixer
 description=System core framework library of One UI ROM ported from Samsung Galaxy S10 (beyond1q) as a dependency of any One UI/Samsung Magisk Modules for non-One UI/non-Touchwiz ROM.
 

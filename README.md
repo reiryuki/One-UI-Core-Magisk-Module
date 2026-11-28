@@ -4,11 +4,11 @@
 - One UI blobs are owned by Samsung™.
 - The MIT license specified here is for the Magisk Module only, not for One UI blobs.
 
-## Descriptions
+## Description
 System core framework library of One UI ROM ported from Samsung Galaxy S10 (beyond1q) as a dependency of any One UI/Samsung Magisk Modules
 
 ## For Samsung Apps Porting
-- You need to declare this line bellow in your app AndroidManifest.xml at `<application />` to use this One UI Core:
+- You need to declare this line below in your app AndroidManifest.xml at `<application />` to use this One UI Core:
 
   `<uses-library android:name="oneui" android:required="false" />`
 
@@ -24,9 +24,16 @@ System core framework library of One UI ROM ported from Samsung Galaxy S10 (beyo
 - /system/etc/permissions/: https://dumps.tadiphone.dev/dumps/samsung/z3s z3sxxx-user-13-TP1A.220624.014-G988BXXUHHWF1-release-keys
 - floating_feature.xml: https://dumps.tadiphone.dev/dumps/samsung/pa2q pa2qsqw-user-15-AP3A.240905.015.A2-S936USQU1AYA1-release-keys
 
-## Changelog
+## Requirements
+- NOT in One UI nor Touchwiz ROM
+- Magisk or Kitsune Mask or KernelSU or Apatch installed
 
-v2.5
+## Download Links and Changelog
+
+v2.6 https://github.com/reiryuki/One-UI-Core-Magisk-Module
+- Fix semDisplayDeviceType method
+
+v2.5 https://move2link.co/8c265f3
 - Fix crash in com.samsung.android.app.sharelive
 
 v2.4
@@ -59,21 +66,14 @@ v1.7
 - Update floating_feature.xml from pa2qsqw-user-15-AP3A.240905.015.A2-S936USQU1AYA1-release-keys
 - Fix crashes
 
-v1.6
-- Fix a crash
-
-## Requirements
-- NOT in One UI nor Touchwiz ROM
-- Magisk or Kitsune Mask or KernelSU or Apatch installed
-
-## Installation Guide & Download Link
-- If you are using KernelSU, you need to disable Unmount Modules by Default in KernelSU app settings and install https://github.com/KernelSU-Modules-Repo/meta-overlayfs or https://github.com/KernelSU-Modules-Repo/magic_mount_rs or https://github.com/KernelSU-Modules-Repo/hybrid_mount first depending on ROM compatibility
-- Install this module https://move2link.co/8c265f3 via Magisk app or Kitsune Mask app or KernelSU app or Apatch app or Recovery if Magisk or Kitsune Mask installed
-- Install any One UI/Samsung Magisk Module which depends on this module
-- Reboot
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
+
+## Installation Guide
+- If you are using KernelSU, you need to disable Unmount Modules by Default in KernelSU app settings and install https://github.com/KernelSU-Modules-Repo/meta-overlayfs or https://github.com/KernelSU-Modules-Repo/magic_mount_rs or https://github.com/KernelSU-Modules-Repo/hybrid_mount or https://github.com/maxsteeel/nomount first depending on ROM compatibility
+- Install this module via Magisk app or Kitsune Mask app or KernelSU app or Apatch app or Recovery if Magisk or Kitsune Mask installed
+- Install any One UI/Samsung Magisk Module which depends on this module
+- Reboot
 
 ## Optionals
 - https://t.me/ryukinotes/33
@@ -83,15 +83,15 @@ https://t.me/ryukinotes/97
 - https://t.me/ryukinotes/33
 - Global: https://t.me/ryukinotes/34
 
-## Support & Bug Report
+## Support and Bug Report
 - https://t.me/ryukinotes/54
 - If you don't do above, issues will be closed immediately
 
 ## Credits and Contributors
 - https://t.me/androidryukimodsdiscussions
-- You can contribute ideas about this Magisk Module here: https://t.me/androidappsportdevelopment
+- https://t.me/androidappsportdevelopment
 
-## Sponsors
+## Sponsors and Donation
 https://t.me/ryukinotes/25
 
 
