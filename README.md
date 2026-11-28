@@ -32,6 +32,8 @@ System core framework library of One UI ROM ported from Samsung Galaxy S10 (beyo
 
 v2.6 https://github.com/reiryuki/One-UI-Core-Magisk-Module
 - Fix semDisplayDeviceType method
+- Resets module folders/files permissions at post-fs-data
+- Move _uninstall.log to /data/adb/logs/
 
 v2.5 https://move2link.co/8c265f3
 - Fix crash in com.samsung.android.app.sharelive
